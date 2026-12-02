@@ -64,6 +64,8 @@ The map is designed as a long-run electoral history, not just a recent-cycle vie
 - It includes the major statewide and federal cycles of the 2000s, 2010s, and 2020s
 - It extends through 2026 in the currently checked-in data
 
+The November 2026 governor, attorney general, secretary of state, and treasurer results use the Wisconsin Elections Commission's certified ward-by-ward canvass released November 30, 2026. Those four contests are also aggregated to congressional, Assembly, and Senate districts using the atlas crosswalks. The workbook's congressional and legislative contests are available as exact district totals. The former Associated Press county estimate is retained as source history and is ignored by the builders while the official ward file is present.
+
 That makes it possible to compare pre-Obama Wisconsin, the Walker era, the Trump-era partisan reshaping of the state, and the more recent post-2020 map environment in one place.
 
 ## Realignments And Political Storylines

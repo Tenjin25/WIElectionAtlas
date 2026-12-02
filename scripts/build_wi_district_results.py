@@ -208,6 +208,9 @@ def normalize_municipality_for_county(county_norm: str, value: str) -> str:
     # Williamstown's surviving territory was incorporated into Kekoskee for 2025.
     if county_norm == "DODGE" and municipality == "WILLIAMSTOWN":
         return "KEKOSKEE"
+    # Campbell incorporated as the Village of French Island in May 2026.
+    if county_norm == "LA CROSSE" and municipality == "FRENCHISLAND":
+        return "CAMPBELL"
     return municipality
 
 
@@ -527,7 +530,10 @@ def match_row_precincts(
     if not parsed:
         return []
     municipality_norm, kind, ward_nums = parsed
-    allow_kind_change = county_norm == "DODGE" and normalize_municipality_token(municipality_norm) == "WILLIAMSTOWN"
+    allow_kind_change = (
+        (county_norm == "DODGE" and normalize_municipality_token(municipality_norm) == "WILLIAMSTOWN")
+        or (county_norm == "LA CROSSE" and normalize_municipality_token(municipality_norm) == "FRENCHISLAND")
+    )
     matches = []
     if not matches:
         for ward_num in ward_nums:

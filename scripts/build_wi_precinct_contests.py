@@ -60,6 +60,11 @@ def write_precinct_slice_dir(out_dir: Path, results_by_year: dict[str, dict[str,
                     "election_type": (rows[0].get("election_type") if rows else "general") or "general",
                     "file": filename,
                     "rows": len(rows),
+                    **(
+                        {"reporting_level": "county", "provisional": True}
+                        if rows and rows[0].get("reporting_level") == "county"
+                        else {}
+                    ),
                 }
             )
     manifest_entries.sort(key=lambda entry: (int(entry.get("year") or 0), str(entry.get("contest_type") or "")))
@@ -96,6 +101,7 @@ def main() -> None:
     seen_total_rows = set()
     contest_election_types: dict[tuple[str, str], str] = {}
     unmatched_rows = 0
+    unmatched_units: set[tuple[str, str, str]] = set()
     matched_rows = 0
     row_precinct_cache: dict[tuple[str, str, str], list[dict[str, object]]] = {}
 
@@ -120,7 +126,7 @@ def main() -> None:
                 county = normalize_county(row.get("county") or "")
                 ward_label = row_label(row)
                 county_norm = normalize_token(county)
-                if not county or not ward_label:
+                if not county or not ward_label or ward_label.lower().startswith("county totals"):
                     continue
 
                 geometry_vintage = "2025" if year_num >= 2022 and recent_lookup_by_kind is not None else "2020"
@@ -137,11 +143,22 @@ def main() -> None:
                         ward_label,
                         lookup_by_kind,
                         lookup_by_any_kind,
-                        allow_municipality_fallback=(geometry_vintage == "2025"),
+                        allow_municipality_fallback=(
+                            geometry_vintage == "2025"
+                            and not (
+                                year_num >= 2026
+                                and county_norm == "BROWN"
+                                and ward_label in {
+                                    "Village Of Greenleaf Wards 3-4",
+                                    "Village Of Greenleaf Wards 5-6",
+                                }
+                            )
+                        ),
                     )
                     row_precinct_cache[cache_key] = matched_precincts
                 if not matched_precincts:
                     unmatched_rows += 1
+                    unmatched_units.add((year, county, ward_label))
                     continue
                 matched_rows += 1
 
@@ -216,10 +233,44 @@ def main() -> None:
         year_bucket = results_by_year.setdefault(year, {})
         year_bucket.setdefault(office_key, []).append(payload_row)
 
+    # Keep a near-complete election available in county view while the official
+    # statewide ward workbook is pending. The aggregate builder marks these
+    # fallbacks explicitly, and their empty geoid lists prevent them from being
+    # mistaken for precinct geometry.
+    aggregate_path = DATA_DIR / "wi_elections_aggregated.json"
+    if aggregate_path.exists():
+        aggregate_payload = json.loads(aggregate_path.read_text(encoding="utf-8"))
+        for year, offices in (aggregate_payload.get("results_by_year") or {}).items():
+            if min_year is not None and int(year) < min_year:
+                continue
+            for office_key, contests in (offices or {}).items():
+                contest = (contests or {}).get("general") or {}
+                if contest.get("reporting_level") != "county":
+                    continue
+                rows = []
+                for county, result in sorted((contest.get("results") or {}).items()):
+                    rows.append(
+                        {
+                            "county": county,
+                            "precinct_key": county,
+                            "geoids": [],
+                            "election_type": contest.get("election_type") or "general",
+                            "reporting_level": "county",
+                            "provisional": True,
+                            **result,
+                        }
+                    )
+                if rows:
+                    results_by_year.setdefault(year, {})[office_key] = rows
+
     write_precinct_slice_dir(OUT_DIR, results_by_year)
     print(f"Wrote {OUT_DIR}")
     print(f"Matched rows: {matched_rows}")
     print(f"Unmatched rows: {unmatched_rows}")
+    if unmatched_units:
+        print("Unmatched reporting units:")
+        for year, county, ward in sorted(unmatched_units):
+            print(f"  {year}: {county} / {ward}")
 
 
 if __name__ == "__main__":

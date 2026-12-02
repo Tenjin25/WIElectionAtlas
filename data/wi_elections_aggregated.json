@@ -1,5 +1,5 @@
 {
-  "generated_from": "Wisconsin ward-level general-election CSVs already in this workspace",
+  "generated_from": "Wisconsin ward-level election CSVs, with county-only provisional fallbacks when no ward file exists",
   "results_by_year": {
     "2000": {
       "presidential": {
@@ -68531,6 +68531,3051 @@
       }
     },
     "2026": {
+      "attorney_general": {
+        "general": {
+          "results": {
+            "Adams": {
+              "dem_votes": 4047,
+              "rep_votes": 6188,
+              "other_votes": 8,
+              "total_votes": 10243,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2141,
+              "margin_pct": 20.902079468905594,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Ashland": {
+              "dem_votes": 3874,
+              "rep_votes": 2853,
+              "other_votes": 4,
+              "total_votes": 6731,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -1021,
+              "margin_pct": -15.16862279007577,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Barron": {
+              "dem_votes": 7834,
+              "rep_votes": 12287,
+              "other_votes": 10,
+              "total_votes": 20131,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 4453,
+              "margin_pct": 22.12011325815906,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Bayfield": {
+              "dem_votes": 5722,
+              "rep_votes": 3787,
+              "other_votes": 10,
+              "total_votes": 9519,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -1935,
+              "margin_pct": -20.327765521588404,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Brown": {
+              "dem_votes": 58894,
+              "rep_votes": 55026,
+              "other_votes": 67,
+              "total_votes": 113987,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -3868,
+              "margin_pct": -3.3933694193197472,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Buffalo": {
+              "dem_votes": 2485,
+              "rep_votes": 3775,
+              "other_votes": 84,
+              "total_votes": 6344,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1290,
+              "margin_pct": 20.334174022698612,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Burnett": {
+              "dem_votes": 3126,
+              "rep_votes": 5449,
+              "other_votes": 0,
+              "total_votes": 8575,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2323,
+              "margin_pct": 27.090379008746357,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Calumet": {
+              "dem_votes": 11068,
+              "rep_votes": 14194,
+              "other_votes": 14,
+              "total_votes": 25276,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 3126,
+              "margin_pct": 12.367463206203514,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Chippewa": {
+              "dem_votes": 13242,
+              "rep_votes": 16684,
+              "other_votes": 12,
+              "total_votes": 29938,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 3442,
+              "margin_pct": 11.497093994254794,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Clark": {
+              "dem_votes": 4123,
+              "rep_votes": 7391,
+              "other_votes": 6,
+              "total_votes": 11520,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 3268,
+              "margin_pct": 28.368055555555554,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Columbia": {
+              "dem_votes": 14250,
+              "rep_votes": 12771,
+              "other_votes": 17,
+              "total_votes": 27038,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -1479,
+              "margin_pct": -5.470079147865967,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Crawford": {
+              "dem_votes": 3575,
+              "rep_votes": 3443,
+              "other_votes": 7,
+              "total_votes": 7025,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -132,
+              "margin_pct": -1.8790035587188614,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Dane": {
+              "dem_votes": 249358,
+              "rep_votes": 60593,
+              "other_votes": 248,
+              "total_votes": 310199,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -188765,
+              "margin_pct": -60.852871866124644,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Dodge": {
+              "dem_votes": 13673,
+              "rep_votes": 23067,
+              "other_votes": 0,
+              "total_votes": 36740,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 9394,
+              "margin_pct": 25.5688622754491,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Door": {
+              "dem_votes": 9406,
+              "rep_votes": 8080,
+              "other_votes": 7,
+              "total_votes": 17493,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -1326,
+              "margin_pct": -7.580174927113703,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Douglas": {
+              "dem_votes": 11287,
+              "rep_votes": 7878,
+              "other_votes": 10,
+              "total_votes": 19175,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -3409,
+              "margin_pct": -17.778357235984355,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Dunn": {
+              "dem_votes": 9411,
+              "rep_votes": 10187,
+              "other_votes": 0,
+              "total_votes": 19598,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 776,
+              "margin_pct": 3.9595877130319423,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Eau Claire": {
+              "dem_votes": 31661,
+              "rep_votes": 19006,
+              "other_votes": 39,
+              "total_votes": 50706,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -12655,
+              "margin_pct": -24.957598706267504,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Florence": {
+              "dem_votes": 682,
+              "rep_votes": 1754,
+              "other_votes": 1,
+              "total_votes": 2437,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1072,
+              "margin_pct": 43.98851046368486,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Fond Du Lac": {
+              "dem_votes": 16387,
+              "rep_votes": 27461,
+              "other_votes": 8,
+              "total_votes": 43856,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 11074,
+              "margin_pct": 25.25082086829624,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Forest": {
+              "dem_votes": 1490,
+              "rep_votes": 2506,
+              "other_votes": 1,
+              "total_votes": 3997,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1016,
+              "margin_pct": 25.41906429822367,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Grant": {
+              "dem_votes": 9420,
+              "rep_votes": 10358,
+              "other_votes": 4,
+              "total_votes": 19782,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 938,
+              "margin_pct": 4.7416843595187546,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Green": {
+              "dem_votes": 9441,
+              "rep_votes": 7624,
+              "other_votes": 11,
+              "total_votes": 17076,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -1817,
+              "margin_pct": -10.640665261185289,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Green Lake": {
+              "dem_votes": 2896,
+              "rep_votes": 5418,
+              "other_votes": 5,
+              "total_votes": 8319,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2522,
+              "margin_pct": 30.31614376727972,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Iowa": {
+              "dem_votes": 6811,
+              "rep_votes": 4608,
+              "other_votes": 10,
+              "total_votes": 11429,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -2203,
+              "margin_pct": -19.27552716773121,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Iron": {
+              "dem_votes": 1266,
+              "rep_votes": 1911,
+              "other_votes": 0,
+              "total_votes": 3177,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 645,
+              "margin_pct": 20.302171860245515,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Jackson": {
+              "dem_votes": 3861,
+              "rep_votes": 4398,
+              "other_votes": 0,
+              "total_votes": 8259,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 537,
+              "margin_pct": 6.50199782055939,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Jefferson": {
+              "dem_votes": 17588,
+              "rep_votes": 20237,
+              "other_votes": 25,
+              "total_votes": 37850,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2649,
+              "margin_pct": 6.998678996036987,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Juneau": {
+              "dem_votes": 4186,
+              "rep_votes": 6506,
+              "other_votes": 3,
+              "total_votes": 10695,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2320,
+              "margin_pct": 21.692379616643294,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Kenosha": {
+              "dem_votes": 35748,
+              "rep_votes": 30939,
+              "other_votes": 48,
+              "total_votes": 66735,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -4809,
+              "margin_pct": -7.2061137334232415,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Kewaunee": {
+              "dem_votes": 3617,
+              "rep_votes": 6001,
+              "other_votes": 2,
+              "total_votes": 9620,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2384,
+              "margin_pct": 24.781704781704782,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "La Crosse": {
+              "dem_votes": 35197,
+              "rep_votes": 21724,
+              "other_votes": 0,
+              "total_votes": 56921,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -13473,
+              "margin_pct": -23.669647406054004,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Lafayette": {
+              "dem_votes": 2954,
+              "rep_votes": 3574,
+              "other_votes": 0,
+              "total_votes": 6528,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 620,
+              "margin_pct": 9.497549019607842,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Langlade": {
+              "dem_votes": 3135,
+              "rep_votes": 5640,
+              "other_votes": 0,
+              "total_votes": 8775,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2505,
+              "margin_pct": 28.547008547008545,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Lincoln": {
+              "dem_votes": 5326,
+              "rep_votes": 7637,
+              "other_votes": 3,
+              "total_votes": 12966,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2311,
+              "margin_pct": 17.823538485269168,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Manitowoc": {
+              "dem_votes": 14510,
+              "rep_votes": 19638,
+              "other_votes": 10,
+              "total_votes": 34158,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 5128,
+              "margin_pct": 15.012588559049126,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marathon": {
+              "dem_votes": 27225,
+              "rep_votes": 33463,
+              "other_votes": 24,
+              "total_votes": 60712,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 6238,
+              "margin_pct": 10.27473975490842,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marinette": {
+              "dem_votes": 6230,
+              "rep_votes": 11490,
+              "other_votes": 12,
+              "total_votes": 17732,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 5260,
+              "margin_pct": 29.66388450259418,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Marquette": {
+              "dem_votes": 2798,
+              "rep_votes": 4681,
+              "other_votes": 12,
+              "total_votes": 7491,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1883,
+              "margin_pct": 25.136830863703107,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Menominee": {
+              "dem_votes": 921,
+              "rep_votes": 240,
+              "other_votes": 0,
+              "total_votes": 1161,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -681,
+              "margin_pct": -58.656330749354005,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Milwaukee": {
+              "dem_votes": 268676,
+              "rep_votes": 85131,
+              "other_votes": 328,
+              "total_votes": 354135,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -183545,
+              "margin_pct": -51.82910471995144,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Monroe": {
+              "dem_votes": 7417,
+              "rep_votes": 10102,
+              "other_votes": 10,
+              "total_votes": 17529,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2685,
+              "margin_pct": 15.317473900393633,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Oconto": {
+              "dem_votes": 6088,
+              "rep_votes": 12722,
+              "other_votes": 10,
+              "total_votes": 18820,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 6634,
+              "margin_pct": 35.24973432518597,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Oneida": {
+              "dem_votes": 8817,
+              "rep_votes": 11256,
+              "other_votes": 13,
+              "total_votes": 20086,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2439,
+              "margin_pct": 12.142786020113512,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Outagamie": {
+              "dem_votes": 42768,
+              "rep_votes": 42436,
+              "other_votes": 0,
+              "total_votes": 85204,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -332,
+              "margin_pct": -0.389653067931083,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Ozaukee": {
+              "dem_votes": 24223,
+              "rep_votes": 26543,
+              "other_votes": 33,
+              "total_votes": 50799,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2320,
+              "margin_pct": 4.567019035807792,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Pepin": {
+              "dem_votes": 1335,
+              "rep_votes": 2025,
+              "other_votes": 0,
+              "total_votes": 3360,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 690,
+              "margin_pct": 20.535714285714285,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Pierce": {
+              "dem_votes": 9061,
+              "rep_votes": 10613,
+              "other_votes": 11,
+              "total_votes": 19685,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1552,
+              "margin_pct": 7.884175768351537,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Polk": {
+              "dem_votes": 8158,
+              "rep_votes": 13406,
+              "other_votes": 0,
+              "total_votes": 21564,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 5248,
+              "margin_pct": 24.336857725839362,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Portage": {
+              "dem_votes": 19435,
+              "rep_votes": 14639,
+              "other_votes": 10,
+              "total_votes": 34084,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -4796,
+              "margin_pct": -14.071118413331767,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Price": {
+              "dem_votes": 2599,
+              "rep_votes": 4268,
+              "other_votes": 0,
+              "total_votes": 6867,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1669,
+              "margin_pct": 24.304645405562837,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Racine": {
+              "dem_votes": 42516,
+              "rep_votes": 39502,
+              "other_votes": 69,
+              "total_votes": 82087,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -3014,
+              "margin_pct": -3.6717141569310607,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Richland": {
+              "dem_votes": 3449,
+              "rep_votes": 3404,
+              "other_votes": 3,
+              "total_votes": 6856,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -45,
+              "margin_pct": -0.6563593932322054,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Rock": {
+              "dem_votes": 40004,
+              "rep_votes": 26956,
+              "other_votes": 55,
+              "total_votes": 67015,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -13048,
+              "margin_pct": -19.470267850481235,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Rusk": {
+              "dem_votes": 2261,
+              "rep_votes": 4160,
+              "other_votes": 8,
+              "total_votes": 6429,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1899,
+              "margin_pct": 29.538030797946803,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sauk": {
+              "dem_votes": 15966,
+              "rep_votes": 13390,
+              "other_votes": 0,
+              "total_votes": 29356,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -2576,
+              "margin_pct": -8.775037471045101,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Sawyer": {
+              "dem_votes": 4099,
+              "rep_votes": 5011,
+              "other_votes": 6,
+              "total_votes": 9116,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 912,
+              "margin_pct": 10.004387889425187,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Shawano": {
+              "dem_votes": 6152,
+              "rep_votes": 11197,
+              "other_votes": 10,
+              "total_votes": 17359,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 5045,
+              "margin_pct": 29.06273402845786,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sheboygan": {
+              "dem_votes": 23752,
+              "rep_votes": 28115,
+              "other_votes": 39,
+              "total_votes": 51906,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 4363,
+              "margin_pct": 8.405579316456672,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "St. Croix": {
+              "dem_votes": 20492,
+              "rep_votes": 26527,
+              "other_votes": 27,
+              "total_votes": 47046,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 6035,
+              "margin_pct": 12.827870594737064,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Taylor": {
+              "dem_votes": 2416,
+              "rep_votes": 5843,
+              "other_votes": 0,
+              "total_votes": 8259,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 3427,
+              "margin_pct": 41.49412761835573,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Trempealeau": {
+              "dem_votes": 5624,
+              "rep_votes": 6643,
+              "other_votes": 6,
+              "total_votes": 12273,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1019,
+              "margin_pct": 8.302778456775034,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Vernon": {
+              "dem_votes": 6908,
+              "rep_votes": 6375,
+              "other_votes": 11,
+              "total_votes": 13294,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -533,
+              "margin_pct": -4.00932751617271,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Vilas": {
+              "dem_votes": 5138,
+              "rep_votes": 7904,
+              "other_votes": 5,
+              "total_votes": 13047,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 2766,
+              "margin_pct": 21.200275925500115,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Walworth": {
+              "dem_votes": 20056,
+              "rep_votes": 25986,
+              "other_votes": 33,
+              "total_votes": 46075,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 5930,
+              "margin_pct": 12.870320130222462,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Washburn": {
+              "dem_votes": 3439,
+              "rep_votes": 5341,
+              "other_votes": 2,
+              "total_votes": 8782,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 1902,
+              "margin_pct": 21.657936688681396,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Washington": {
+              "dem_votes": 23945,
+              "rep_votes": 46558,
+              "other_votes": 43,
+              "total_votes": 70546,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 22613,
+              "margin_pct": 32.05426246704278,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waukesha": {
+              "dem_votes": 92856,
+              "rep_votes": 124670,
+              "other_votes": 129,
+              "total_votes": 217655,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 31814,
+              "margin_pct": 14.616709930853874,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Waupaca": {
+              "dem_votes": 8450,
+              "rep_votes": 14544,
+              "other_votes": 12,
+              "total_votes": 23006,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 6094,
+              "margin_pct": 26.488742067286797,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waushara": {
+              "dem_votes": 3842,
+              "rep_votes": 7194,
+              "other_votes": 0,
+              "total_votes": 11036,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 3352,
+              "margin_pct": 30.37332366799565,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Winnebago": {
+              "dem_votes": 38319,
+              "rep_votes": 33788,
+              "other_votes": 35,
+              "total_votes": 72142,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": -4531,
+              "margin_pct": -6.280668681212054,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Wood": {
+              "dem_votes": 14316,
+              "rep_votes": 17672,
+              "other_votes": 16,
+              "total_votes": 32004,
+              "dem_candidate": "Josh Kaul",
+              "rep_candidate": "Eric Toney",
+              "margin": 3356,
+              "margin_pct": 10.486189226346706,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            }
+          },
+          "election_type": "general"
+        }
+      },
+      "governor": {
+        "general": {
+          "results": {
+            "Adams": {
+              "dem_votes": 3938,
+              "rep_votes": 6307,
+              "other_votes": 24,
+              "total_votes": 10269,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2369,
+              "margin_pct": 23.06943227188626,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Ashland": {
+              "dem_votes": 3866,
+              "rep_votes": 2901,
+              "other_votes": 20,
+              "total_votes": 6787,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -965,
+              "margin_pct": -14.218358626786504,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Barron": {
+              "dem_votes": 7550,
+              "rep_votes": 12593,
+              "other_votes": 30,
+              "total_votes": 20173,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 5043,
+              "margin_pct": 24.998760719773955,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Bayfield": {
+              "dem_votes": 5701,
+              "rep_votes": 3841,
+              "other_votes": 15,
+              "total_votes": 9557,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -1860,
+              "margin_pct": -19.462174322486135,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Brown": {
+              "dem_votes": 58415,
+              "rep_votes": 55949,
+              "other_votes": 189,
+              "total_votes": 114553,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -2466,
+              "margin_pct": -2.1527153370055783,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Buffalo": {
+              "dem_votes": 2350,
+              "rep_votes": 3940,
+              "other_votes": 54,
+              "total_votes": 6344,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1590,
+              "margin_pct": 25.063051702395967,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Burnett": {
+              "dem_votes": 3055,
+              "rep_votes": 5552,
+              "other_votes": 2,
+              "total_votes": 8609,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2497,
+              "margin_pct": 29.004530142873737,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Calumet": {
+              "dem_votes": 10920,
+              "rep_votes": 14429,
+              "other_votes": 43,
+              "total_votes": 25392,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3509,
+              "margin_pct": 13.819313169502207,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Chippewa": {
+              "dem_votes": 12727,
+              "rep_votes": 17283,
+              "other_votes": 45,
+              "total_votes": 30055,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 4556,
+              "margin_pct": 15.158875395108968,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Clark": {
+              "dem_votes": 3827,
+              "rep_votes": 7730,
+              "other_votes": 22,
+              "total_votes": 11579,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3903,
+              "margin_pct": 33.70757405648156,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Columbia": {
+              "dem_votes": 13971,
+              "rep_votes": 13174,
+              "other_votes": 44,
+              "total_votes": 27189,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -797,
+              "margin_pct": -2.9313325241825736,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Crawford": {
+              "dem_votes": 3461,
+              "rep_votes": 3604,
+              "other_votes": 11,
+              "total_votes": 7076,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 143,
+              "margin_pct": 2.0209157716223856,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Dane": {
+              "dem_votes": 250411,
+              "rep_votes": 60842,
+              "other_votes": 576,
+              "total_votes": 311829,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -189569,
+              "margin_pct": -60.7926139005673,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Dodge": {
+              "dem_votes": 13317,
+              "rep_votes": 23660,
+              "other_votes": 10,
+              "total_votes": 36987,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 10343,
+              "margin_pct": 27.963879200800278,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Door": {
+              "dem_votes": 9255,
+              "rep_votes": 8312,
+              "other_votes": 26,
+              "total_votes": 17593,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -943,
+              "margin_pct": -5.360086397999204,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Douglas": {
+              "dem_votes": 11182,
+              "rep_votes": 8070,
+              "other_votes": 35,
+              "total_votes": 19287,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -3112,
+              "margin_pct": -16.13522061492197,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Dunn": {
+              "dem_votes": 9189,
+              "rep_votes": 10561,
+              "other_votes": 8,
+              "total_votes": 19758,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1372,
+              "margin_pct": 6.944022674359752,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Eau Claire": {
+              "dem_votes": 31346,
+              "rep_votes": 19601,
+              "other_votes": 98,
+              "total_votes": 51045,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -11745,
+              "margin_pct": -23.009109609168384,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Florence": {
+              "dem_votes": 671,
+              "rep_votes": 1779,
+              "other_votes": 0,
+              "total_votes": 2450,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1108,
+              "margin_pct": 45.224489795918366,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Fond Du Lac": {
+              "dem_votes": 16621,
+              "rep_votes": 27383,
+              "other_votes": 53,
+              "total_votes": 44057,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 10762,
+              "margin_pct": 24.427446262795925,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Forest": {
+              "dem_votes": 1424,
+              "rep_votes": 2580,
+              "other_votes": 7,
+              "total_votes": 4011,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1156,
+              "margin_pct": 28.82074295686861,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Grant": {
+              "dem_votes": 9256,
+              "rep_votes": 10694,
+              "other_votes": 12,
+              "total_votes": 19962,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1438,
+              "margin_pct": 7.203687005310089,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Green": {
+              "dem_votes": 9287,
+              "rep_votes": 7892,
+              "other_votes": 25,
+              "total_votes": 17204,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -1395,
+              "margin_pct": -8.108579400139503,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Green Lake": {
+              "dem_votes": 2838,
+              "rep_votes": 5507,
+              "other_votes": 17,
+              "total_votes": 8362,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2669,
+              "margin_pct": 31.918201387227935,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Iowa": {
+              "dem_votes": 6657,
+              "rep_votes": 4827,
+              "other_votes": 27,
+              "total_votes": 11511,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -1830,
+              "margin_pct": -15.897836851707062,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Iron": {
+              "dem_votes": 1231,
+              "rep_votes": 1983,
+              "other_votes": 3,
+              "total_votes": 3217,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 752,
+              "margin_pct": 23.3758159776189,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Jackson": {
+              "dem_votes": 3702,
+              "rep_votes": 4632,
+              "other_votes": 0,
+              "total_votes": 8334,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 930,
+              "margin_pct": 11.159107271418286,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Jefferson": {
+              "dem_votes": 17338,
+              "rep_votes": 20748,
+              "other_votes": 80,
+              "total_votes": 38166,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3410,
+              "margin_pct": 8.934653880417125,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Juneau": {
+              "dem_votes": 4066,
+              "rep_votes": 6681,
+              "other_votes": 17,
+              "total_votes": 10764,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2615,
+              "margin_pct": 24.293942772203643,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Kenosha": {
+              "dem_votes": 35399,
+              "rep_votes": 31570,
+              "other_votes": 104,
+              "total_votes": 67073,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -3829,
+              "margin_pct": -5.70870544034112,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Kewaunee": {
+              "dem_votes": 3438,
+              "rep_votes": 6237,
+              "other_votes": 18,
+              "total_votes": 9693,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2799,
+              "margin_pct": 28.876508820798513,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "La Crosse": {
+              "dem_votes": 34754,
+              "rep_votes": 22536,
+              "other_votes": 6,
+              "total_votes": 57296,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -12218,
+              "margin_pct": -21.324350740016758,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Lafayette": {
+              "dem_votes": 2857,
+              "rep_votes": 3695,
+              "other_votes": 0,
+              "total_votes": 6552,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 838,
+              "margin_pct": 12.789987789987789,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Langlade": {
+              "dem_votes": 3034,
+              "rep_votes": 5800,
+              "other_votes": 2,
+              "total_votes": 8836,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2766,
+              "margin_pct": 31.303757356269806,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Lincoln": {
+              "dem_votes": 5098,
+              "rep_votes": 7948,
+              "other_votes": 24,
+              "total_votes": 13070,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2850,
+              "margin_pct": 21.80566182096404,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Manitowoc": {
+              "dem_votes": 14084,
+              "rep_votes": 20233,
+              "other_votes": 69,
+              "total_votes": 34386,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 6149,
+              "margin_pct": 17.882277671145232,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marathon": {
+              "dem_votes": 26382,
+              "rep_votes": 34470,
+              "other_votes": 86,
+              "total_votes": 60938,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 8088,
+              "margin_pct": 13.272506481998098,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marinette": {
+              "dem_votes": 6024,
+              "rep_votes": 11747,
+              "other_votes": 45,
+              "total_votes": 17816,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 5723,
+              "margin_pct": 32.12281095644365,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Marquette": {
+              "dem_votes": 2732,
+              "rep_votes": 4808,
+              "other_votes": 26,
+              "total_votes": 7566,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2076,
+              "margin_pct": 27.4385408406027,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Menominee": {
+              "dem_votes": 931,
+              "rep_votes": 248,
+              "other_votes": 0,
+              "total_votes": 1179,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -683,
+              "margin_pct": -57.93044953350297,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Milwaukee": {
+              "dem_votes": 271143,
+              "rep_votes": 85634,
+              "other_votes": 906,
+              "total_votes": 357683,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -185509,
+              "margin_pct": -51.864080764252144,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Monroe": {
+              "dem_votes": 7178,
+              "rep_votes": 10462,
+              "other_votes": 36,
+              "total_votes": 17676,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3284,
+              "margin_pct": 18.578863996379273,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Oconto": {
+              "dem_votes": 5867,
+              "rep_votes": 13002,
+              "other_votes": 40,
+              "total_votes": 18909,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 7135,
+              "margin_pct": 37.73335448728119,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Oneida": {
+              "dem_votes": 8563,
+              "rep_votes": 11595,
+              "other_votes": 32,
+              "total_votes": 20190,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3032,
+              "margin_pct": 15.017335314512135,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Outagamie": {
+              "dem_votes": 42432,
+              "rep_votes": 42987,
+              "other_votes": 16,
+              "total_votes": 85435,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 555,
+              "margin_pct": 0.649616667642067,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Ozaukee": {
+              "dem_votes": 24119,
+              "rep_votes": 26708,
+              "other_votes": 110,
+              "total_votes": 50937,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2589,
+              "margin_pct": 5.0827492785205255,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Pepin": {
+              "dem_votes": 1256,
+              "rep_votes": 2114,
+              "other_votes": 2,
+              "total_votes": 3372,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 858,
+              "margin_pct": 25.444839857651246,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Pierce": {
+              "dem_votes": 8890,
+              "rep_votes": 10853,
+              "other_votes": 27,
+              "total_votes": 19770,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1963,
+              "margin_pct": 9.929185634800202,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Polk": {
+              "dem_votes": 8031,
+              "rep_votes": 13609,
+              "other_votes": 8,
+              "total_votes": 21648,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 5578,
+              "margin_pct": 25.766814486326684,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Portage": {
+              "dem_votes": 19297,
+              "rep_votes": 15099,
+              "other_votes": 59,
+              "total_votes": 34455,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -4198,
+              "margin_pct": -12.184008126541865,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Price": {
+              "dem_votes": 2504,
+              "rep_votes": 4415,
+              "other_votes": 1,
+              "total_votes": 6920,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1911,
+              "margin_pct": 27.61560693641619,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Racine": {
+              "dem_votes": 42213,
+              "rep_votes": 40381,
+              "other_votes": 139,
+              "total_votes": 82733,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -1832,
+              "margin_pct": -2.214352193199811,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Richland": {
+              "dem_votes": 3295,
+              "rep_votes": 3600,
+              "other_votes": 11,
+              "total_votes": 6906,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 305,
+              "margin_pct": 4.416449464233999,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Rock": {
+              "dem_votes": 39552,
+              "rep_votes": 27725,
+              "other_votes": 146,
+              "total_votes": 67423,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -11827,
+              "margin_pct": -17.541491775803507,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Rusk": {
+              "dem_votes": 2158,
+              "rep_votes": 4338,
+              "other_votes": 13,
+              "total_votes": 6509,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2180,
+              "margin_pct": 33.49208787832232,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sauk": {
+              "dem_votes": 15695,
+              "rep_votes": 13842,
+              "other_votes": 14,
+              "total_votes": 29551,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -1853,
+              "margin_pct": -6.270515380190179,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Sawyer": {
+              "dem_votes": 4058,
+              "rep_votes": 5123,
+              "other_votes": 13,
+              "total_votes": 9194,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1065,
+              "margin_pct": 11.583641505329563,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Shawano": {
+              "dem_votes": 6031,
+              "rep_votes": 11397,
+              "other_votes": 27,
+              "total_votes": 17455,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 5366,
+              "margin_pct": 30.741907762818677,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sheboygan": {
+              "dem_votes": 23347,
+              "rep_votes": 28736,
+              "other_votes": 146,
+              "total_votes": 52229,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 5389,
+              "margin_pct": 10.31802255451952,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "St. Croix": {
+              "dem_votes": 20214,
+              "rep_votes": 26975,
+              "other_votes": 73,
+              "total_votes": 47262,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 6761,
+              "margin_pct": 14.305361601286446,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Taylor": {
+              "dem_votes": 2268,
+              "rep_votes": 6005,
+              "other_votes": 4,
+              "total_votes": 8277,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3737,
+              "margin_pct": 45.14920865047722,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Trempealeau": {
+              "dem_votes": 5463,
+              "rep_votes": 6880,
+              "other_votes": 17,
+              "total_votes": 12360,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 1417,
+              "margin_pct": 11.464401294498382,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Vernon": {
+              "dem_votes": 6698,
+              "rep_votes": 6653,
+              "other_votes": 31,
+              "total_votes": 13382,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -45,
+              "margin_pct": -0.33627260499177997,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Vilas": {
+              "dem_votes": 5040,
+              "rep_votes": 8042,
+              "other_votes": 16,
+              "total_votes": 13098,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3002,
+              "margin_pct": 22.919529699190715,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Walworth": {
+              "dem_votes": 19860,
+              "rep_votes": 26410,
+              "other_votes": 81,
+              "total_votes": 46351,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 6550,
+              "margin_pct": 14.13130245302151,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Washburn": {
+              "dem_votes": 3390,
+              "rep_votes": 5425,
+              "other_votes": 12,
+              "total_votes": 8827,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 2035,
+              "margin_pct": 23.05426532230656,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Washington": {
+              "dem_votes": 23559,
+              "rep_votes": 47161,
+              "other_votes": 148,
+              "total_votes": 70868,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 23602,
+              "margin_pct": 33.30417113506801,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waukesha": {
+              "dem_votes": 92658,
+              "rep_votes": 125805,
+              "other_votes": 372,
+              "total_votes": 218835,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 33147,
+              "margin_pct": 15.147028583179106,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Waupaca": {
+              "dem_votes": 8374,
+              "rep_votes": 14727,
+              "other_votes": 44,
+              "total_votes": 23145,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 6353,
+              "margin_pct": 27.448693022251025,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waushara": {
+              "dem_votes": 3775,
+              "rep_votes": 7327,
+              "other_votes": 6,
+              "total_votes": 11108,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 3552,
+              "margin_pct": 31.97695354699316,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Winnebago": {
+              "dem_votes": 38061,
+              "rep_votes": 34365,
+              "other_votes": 170,
+              "total_votes": 72596,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": -3696,
+              "margin_pct": -5.0911895972229875,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Wood": {
+              "dem_votes": 13881,
+              "rep_votes": 18242,
+              "other_votes": 57,
+              "total_votes": 32180,
+              "dem_candidate": "David Crowley",
+              "rep_candidate": "Tom Tiffany",
+              "margin": 4361,
+              "margin_pct": 13.551895587321317,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            }
+          },
+          "election_type": "general"
+        }
+      },
+      "secretary_of_state": {
+        "general": {
+          "results": {
+            "Adams": {
+              "dem_votes": 3665,
+              "rep_votes": 6132,
+              "other_votes": 438,
+              "total_votes": 10235,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2467,
+              "margin_pct": 24.103566194430876,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Ashland": {
+              "dem_votes": 3631,
+              "rep_votes": 2823,
+              "other_votes": 283,
+              "total_votes": 6737,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -808,
+              "margin_pct": -11.993468903072584,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Barron": {
+              "dem_votes": 7155,
+              "rep_votes": 12288,
+              "other_votes": 690,
+              "total_votes": 20133,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 5133,
+              "margin_pct": 25.495455222768587,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Bayfield": {
+              "dem_votes": 5378,
+              "rep_votes": 3768,
+              "other_votes": 372,
+              "total_votes": 9518,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -1610,
+              "margin_pct": -16.915318344189956,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Brown": {
+              "dem_votes": 53792,
+              "rep_votes": 54927,
+              "other_votes": 4681,
+              "total_votes": 113400,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1135,
+              "margin_pct": 1.0008818342151675,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Buffalo": {
+              "dem_votes": 2124,
+              "rep_votes": 3873,
+              "other_votes": 347,
+              "total_votes": 6344,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1749,
+              "margin_pct": 27.56935687263556,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Burnett": {
+              "dem_votes": 2883,
+              "rep_votes": 5422,
+              "other_votes": 272,
+              "total_votes": 8577,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2539,
+              "margin_pct": 29.602425090357936,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Calumet": {
+              "dem_votes": 9893,
+              "rep_votes": 14211,
+              "other_votes": 1035,
+              "total_votes": 25139,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 4318,
+              "margin_pct": 17.176498667409206,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Chippewa": {
+              "dem_votes": 11774,
+              "rep_votes": 16803,
+              "other_votes": 1151,
+              "total_votes": 29728,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 5029,
+              "margin_pct": 16.916711517761033,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Clark": {
+              "dem_votes": 3457,
+              "rep_votes": 7548,
+              "other_votes": 447,
+              "total_votes": 11452,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 4091,
+              "margin_pct": 35.72301781348236,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Columbia": {
+              "dem_votes": 12881,
+              "rep_votes": 12898,
+              "other_votes": 1023,
+              "total_votes": 26802,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 17,
+              "margin_pct": 0.06342810238041938,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Crawford": {
+              "dem_votes": 3218,
+              "rep_votes": 3515,
+              "other_votes": 268,
+              "total_votes": 7001,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 297,
+              "margin_pct": 4.242251106984717,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Dane": {
+              "dem_votes": 234433,
+              "rep_votes": 60261,
+              "other_votes": 13325,
+              "total_votes": 308019,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -174172,
+              "margin_pct": -56.545862430564355,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Dodge": {
+              "dem_votes": 12120,
+              "rep_votes": 23330,
+              "other_votes": 1153,
+              "total_votes": 36603,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 11210,
+              "margin_pct": 30.625904980466085,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Door": {
+              "dem_votes": 8499,
+              "rep_votes": 8173,
+              "other_votes": 695,
+              "total_votes": 17367,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -326,
+              "margin_pct": -1.8771232797834974,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Douglas": {
+              "dem_votes": 10562,
+              "rep_votes": 7793,
+              "other_votes": 829,
+              "total_votes": 19184,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -2769,
+              "margin_pct": -14.433903252710593,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Dunn": {
+              "dem_votes": 8517,
+              "rep_votes": 10263,
+              "other_votes": 789,
+              "total_votes": 19569,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1746,
+              "margin_pct": 8.922275026828148,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Eau Claire": {
+              "dem_votes": 29070,
+              "rep_votes": 19023,
+              "other_votes": 2260,
+              "total_votes": 50353,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -10047,
+              "margin_pct": -19.95313089587512,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Florence": {
+              "dem_votes": 638,
+              "rep_votes": 1738,
+              "other_votes": 53,
+              "total_votes": 2429,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1100,
+              "margin_pct": 45.28612597776863,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Fond Du Lac": {
+              "dem_votes": 15173,
+              "rep_votes": 26941,
+              "other_votes": 1417,
+              "total_votes": 43531,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 11768,
+              "margin_pct": 27.033608233213112,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Forest": {
+              "dem_votes": 1317,
+              "rep_votes": 2503,
+              "other_votes": 165,
+              "total_votes": 3985,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1186,
+              "margin_pct": 29.76160602258469,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Grant": {
+              "dem_votes": 8413,
+              "rep_votes": 10538,
+              "other_votes": 730,
+              "total_votes": 19681,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2125,
+              "margin_pct": 10.797215588638789,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Green": {
+              "dem_votes": 8390,
+              "rep_votes": 7634,
+              "other_votes": 942,
+              "total_votes": 16966,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -756,
+              "margin_pct": -4.455970765059531,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Green Lake": {
+              "dem_votes": 2584,
+              "rep_votes": 5439,
+              "other_votes": 269,
+              "total_votes": 8292,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2855,
+              "margin_pct": 34.430776652194886,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Iowa": {
+              "dem_votes": 6077,
+              "rep_votes": 4787,
+              "other_votes": 498,
+              "total_votes": 11362,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -1290,
+              "margin_pct": -11.353634923428974,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Iron": {
+              "dem_votes": 1171,
+              "rep_votes": 1901,
+              "other_votes": 91,
+              "total_votes": 3163,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 730,
+              "margin_pct": 23.079355042680998,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Jackson": {
+              "dem_votes": 3393,
+              "rep_votes": 4459,
+              "other_votes": 392,
+              "total_votes": 8244,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1066,
+              "margin_pct": 12.930616205725375,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Jefferson": {
+              "dem_votes": 15981,
+              "rep_votes": 20359,
+              "other_votes": 1355,
+              "total_votes": 37695,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 4378,
+              "margin_pct": 11.614272449927046,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Juneau": {
+              "dem_votes": 3717,
+              "rep_votes": 6559,
+              "other_votes": 397,
+              "total_votes": 10673,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2842,
+              "margin_pct": 26.62793966082638,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Kenosha": {
+              "dem_votes": 33298,
+              "rep_votes": 30784,
+              "other_votes": 2583,
+              "total_votes": 66665,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -2514,
+              "margin_pct": -3.7710942773569336,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Kewaunee": {
+              "dem_votes": 3111,
+              "rep_votes": 6071,
+              "other_votes": 383,
+              "total_votes": 9565,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2960,
+              "margin_pct": 30.946157867224255,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "La Crosse": {
+              "dem_votes": 32204,
+              "rep_votes": 21967,
+              "other_votes": 2414,
+              "total_votes": 56585,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -10237,
+              "margin_pct": -18.091366970045065,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Lafayette": {
+              "dem_votes": 2566,
+              "rep_votes": 3656,
+              "other_votes": 240,
+              "total_votes": 6462,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1090,
+              "margin_pct": 16.86784277313525,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Langlade": {
+              "dem_votes": 2840,
+              "rep_votes": 5661,
+              "other_votes": 267,
+              "total_votes": 8768,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2821,
+              "margin_pct": 32.17381386861314,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Lincoln": {
+              "dem_votes": 4800,
+              "rep_votes": 7735,
+              "other_votes": 409,
+              "total_votes": 12944,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2935,
+              "margin_pct": 22.67459826946848,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Manitowoc": {
+              "dem_votes": 13032,
+              "rep_votes": 19798,
+              "other_votes": 1253,
+              "total_votes": 34083,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 6766,
+              "margin_pct": 19.851538890355897,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marathon": {
+              "dem_votes": 24676,
+              "rep_votes": 33608,
+              "other_votes": 2069,
+              "total_votes": 60353,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 8932,
+              "margin_pct": 14.799595711895016,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marinette": {
+              "dem_votes": 5466,
+              "rep_votes": 11526,
+              "other_votes": 652,
+              "total_votes": 17644,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 6060,
+              "margin_pct": 34.34595329857175,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Marquette": {
+              "dem_votes": 2532,
+              "rep_votes": 4710,
+              "other_votes": 237,
+              "total_votes": 7479,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2178,
+              "margin_pct": 29.121540312876053,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Menominee": {
+              "dem_votes": 868,
+              "rep_votes": 244,
+              "other_votes": 51,
+              "total_votes": 1163,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -624,
+              "margin_pct": -53.654342218400686,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Milwaukee": {
+              "dem_votes": 253484,
+              "rep_votes": 84120,
+              "other_votes": 13655,
+              "total_votes": 351259,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -169364,
+              "margin_pct": -48.21627346203229,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Monroe": {
+              "dem_votes": 6476,
+              "rep_votes": 10287,
+              "other_votes": 716,
+              "total_votes": 17479,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 3811,
+              "margin_pct": 21.80330682533326,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Oconto": {
+              "dem_votes": 5305,
+              "rep_votes": 12778,
+              "other_votes": 658,
+              "total_votes": 18741,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 7473,
+              "margin_pct": 39.87514006723227,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Oneida": {
+              "dem_votes": 7976,
+              "rep_votes": 11267,
+              "other_votes": 701,
+              "total_votes": 19944,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 3291,
+              "margin_pct": 16.501203369434418,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Outagamie": {
+              "dem_votes": 38974,
+              "rep_votes": 42142,
+              "other_votes": 3638,
+              "total_votes": 84754,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 3168,
+              "margin_pct": 3.737876678386861,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Ozaukee": {
+              "dem_votes": 22422,
+              "rep_votes": 26581,
+              "other_votes": 1371,
+              "total_votes": 50374,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 4159,
+              "margin_pct": 8.25624330011514,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Pepin": {
+              "dem_votes": 1175,
+              "rep_votes": 2044,
+              "other_votes": 118,
+              "total_votes": 3337,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 869,
+              "margin_pct": 26.041354510038957,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Pierce": {
+              "dem_votes": 8360,
+              "rep_votes": 10436,
+              "other_votes": 905,
+              "total_votes": 19701,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2076,
+              "margin_pct": 10.537536165676869,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Polk": {
+              "dem_votes": 7481,
+              "rep_votes": 13244,
+              "other_votes": 743,
+              "total_votes": 21468,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 5763,
+              "margin_pct": 26.84460592509782,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Portage": {
+              "dem_votes": 18039,
+              "rep_votes": 14633,
+              "other_votes": 1353,
+              "total_votes": 34025,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -3406,
+              "margin_pct": -10.01028655400441,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Price": {
+              "dem_votes": 2332,
+              "rep_votes": 4291,
+              "other_votes": 241,
+              "total_votes": 6864,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1959,
+              "margin_pct": 28.540209790209794,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Racine": {
+              "dem_votes": 39287,
+              "rep_votes": 39499,
+              "other_votes": 3172,
+              "total_votes": 81958,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 212,
+              "margin_pct": 0.25866907440396303,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Richland": {
+              "dem_votes": 3018,
+              "rep_votes": 3557,
+              "other_votes": 263,
+              "total_votes": 6838,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 539,
+              "margin_pct": 7.882421760748757,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Rock": {
+              "dem_votes": 37021,
+              "rep_votes": 26860,
+              "other_votes": 2839,
+              "total_votes": 66720,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -10161,
+              "margin_pct": -15.22931654676259,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Rusk": {
+              "dem_votes": 1965,
+              "rep_votes": 4233,
+              "other_votes": 245,
+              "total_votes": 6443,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2268,
+              "margin_pct": 35.20099332609033,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sauk": {
+              "dem_votes": 14282,
+              "rep_votes": 13746,
+              "other_votes": 1153,
+              "total_votes": 29181,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -536,
+              "margin_pct": -1.836811624001919,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Sawyer": {
+              "dem_votes": 3800,
+              "rep_votes": 5012,
+              "other_votes": 301,
+              "total_votes": 9113,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1212,
+              "margin_pct": 13.299681773290903,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Shawano": {
+              "dem_votes": 5480,
+              "rep_votes": 11259,
+              "other_votes": 586,
+              "total_votes": 17325,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 5779,
+              "margin_pct": 33.35642135642136,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sheboygan": {
+              "dem_votes": 21555,
+              "rep_votes": 28273,
+              "other_votes": 1861,
+              "total_votes": 51689,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 6718,
+              "margin_pct": 12.996962603261816,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "St. Croix": {
+              "dem_votes": 18928,
+              "rep_votes": 26185,
+              "other_votes": 1951,
+              "total_votes": 47064,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 7257,
+              "margin_pct": 15.419428862825088,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Taylor": {
+              "dem_votes": 2071,
+              "rep_votes": 5902,
+              "other_votes": 261,
+              "total_votes": 8234,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 3831,
+              "margin_pct": 46.526597036677195,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Trempealeau": {
+              "dem_votes": 4983,
+              "rep_votes": 6767,
+              "other_votes": 462,
+              "total_votes": 12212,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 1784,
+              "margin_pct": 14.608581722895513,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Vernon": {
+              "dem_votes": 6147,
+              "rep_votes": 6458,
+              "other_votes": 640,
+              "total_votes": 13245,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 311,
+              "margin_pct": 2.348055870139675,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Vilas": {
+              "dem_votes": 4693,
+              "rep_votes": 7859,
+              "other_votes": 415,
+              "total_votes": 12967,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 3166,
+              "margin_pct": 24.41582478599522,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Walworth": {
+              "dem_votes": 18353,
+              "rep_votes": 26048,
+              "other_votes": 1602,
+              "total_votes": 46003,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 7695,
+              "margin_pct": 16.727169967176053,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Washburn": {
+              "dem_votes": 3155,
+              "rep_votes": 5336,
+              "other_votes": 295,
+              "total_votes": 8786,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 2181,
+              "margin_pct": 24.823582972911453,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Washington": {
+              "dem_votes": 21425,
+              "rep_votes": 46783,
+              "other_votes": 2006,
+              "total_votes": 70214,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 25358,
+              "margin_pct": 36.11530464010026,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waukesha": {
+              "dem_votes": 84588,
+              "rep_votes": 124899,
+              "other_votes": 6979,
+              "total_votes": 216466,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 40311,
+              "margin_pct": 18.622324060129536,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Waupaca": {
+              "dem_votes": 7554,
+              "rep_votes": 14390,
+              "other_votes": 964,
+              "total_votes": 22908,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 6836,
+              "margin_pct": 29.841103544613233,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waushara": {
+              "dem_votes": 3477,
+              "rep_votes": 7193,
+              "other_votes": 323,
+              "total_votes": 10993,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 3716,
+              "margin_pct": 33.80332939143091,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Winnebago": {
+              "dem_votes": 35277,
+              "rep_votes": 33707,
+              "other_votes": 2916,
+              "total_votes": 71900,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": -1570,
+              "margin_pct": -2.1835883171070933,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Wood": {
+              "dem_votes": 12927,
+              "rep_votes": 17873,
+              "other_votes": 1122,
+              "total_votes": 31922,
+              "dem_candidate": "JoCasta Zamarripa",
+              "rep_candidate": "Jay Schroeder",
+              "margin": 4946,
+              "margin_pct": 15.494016665622453,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            }
+          },
+          "election_type": "general"
+        }
+      },
       "state_supreme_court": {
         "general": {
           "results": {
@@ -69760,6 +72805,1021 @@
             }
           },
           "election_type": "spring"
+        }
+      },
+      "treasurer": {
+        "general": {
+          "results": {
+            "Adams": {
+              "dem_votes": 3738,
+              "rep_votes": 6449,
+              "other_votes": 4,
+              "total_votes": 10191,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2711,
+              "margin_pct": 26.60190364046708,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Ashland": {
+              "dem_votes": 3756,
+              "rep_votes": 2945,
+              "other_votes": 7,
+              "total_votes": 6708,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -811,
+              "margin_pct": -12.090041741204532,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Barron": {
+              "dem_votes": 7180,
+              "rep_votes": 12908,
+              "other_votes": 12,
+              "total_votes": 20100,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 5728,
+              "margin_pct": 28.497512437810947,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Bayfield": {
+              "dem_votes": 5495,
+              "rep_votes": 3985,
+              "other_votes": 13,
+              "total_votes": 9493,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -1510,
+              "margin_pct": -15.906457389655534,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Brown": {
+              "dem_votes": 54948,
+              "rep_votes": 57979,
+              "other_votes": 80,
+              "total_votes": 113007,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3031,
+              "margin_pct": 2.682134735016415,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Buffalo": {
+              "dem_votes": 2141,
+              "rep_votes": 4058,
+              "other_votes": 145,
+              "total_votes": 6344,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1917,
+              "margin_pct": 30.217528373266077,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Burnett": {
+              "dem_votes": 2910,
+              "rep_votes": 5643,
+              "other_votes": 1,
+              "total_votes": 8554,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2733,
+              "margin_pct": 31.949964928688335,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Calumet": {
+              "dem_votes": 10168,
+              "rep_votes": 14848,
+              "other_votes": 15,
+              "total_votes": 25031,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 4680,
+              "margin_pct": 18.696815948224202,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Chippewa": {
+              "dem_votes": 11946,
+              "rep_votes": 17628,
+              "other_votes": 18,
+              "total_votes": 29592,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 5682,
+              "margin_pct": 19.201135442011356,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Clark": {
+              "dem_votes": 3481,
+              "rep_votes": 7934,
+              "other_votes": 28,
+              "total_votes": 11443,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 4453,
+              "margin_pct": 38.914620291881505,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Columbia": {
+              "dem_votes": 13073,
+              "rep_votes": 13571,
+              "other_votes": 17,
+              "total_votes": 26661,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 498,
+              "margin_pct": 1.8678969280972209,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Crawford": {
+              "dem_votes": 3221,
+              "rep_votes": 3733,
+              "other_votes": 7,
+              "total_votes": 6961,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 512,
+              "margin_pct": 7.355265048125268,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Dane": {
+              "dem_votes": 239679,
+              "rep_votes": 67034,
+              "other_votes": 294,
+              "total_votes": 307007,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -172645,
+              "margin_pct": -56.23487412339132,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Dodge": {
+              "dem_votes": 12215,
+              "rep_votes": 24196,
+              "other_votes": 2,
+              "total_votes": 36413,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 11981,
+              "margin_pct": 32.90308406338396,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Door": {
+              "dem_votes": 8630,
+              "rep_votes": 8655,
+              "other_votes": 11,
+              "total_votes": 17296,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 25,
+              "margin_pct": 0.14454209065679927,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Douglas": {
+              "dem_votes": 10827,
+              "rep_votes": 8266,
+              "other_votes": 13,
+              "total_votes": 19106,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -2561,
+              "margin_pct": -13.404166230503506,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Dunn": {
+              "dem_votes": 8825,
+              "rep_votes": 10676,
+              "other_votes": 2,
+              "total_votes": 19503,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1851,
+              "margin_pct": 9.49084756191355,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fb6a4a"
+              }
+            },
+            "Eau Claire": {
+              "dem_votes": 30110,
+              "rep_votes": 19958,
+              "other_votes": 45,
+              "total_votes": 50113,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -10152,
+              "margin_pct": -20.25821643086624,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Florence": {
+              "dem_votes": 627,
+              "rep_votes": 1794,
+              "other_votes": 1,
+              "total_votes": 2422,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1167,
+              "margin_pct": 48.183319570602805,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Fond Du Lac": {
+              "dem_votes": 15275,
+              "rep_votes": 27985,
+              "other_votes": 13,
+              "total_votes": 43273,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 12710,
+              "margin_pct": 29.371663623968757,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Forest": {
+              "dem_votes": 1317,
+              "rep_votes": 2649,
+              "other_votes": 0,
+              "total_votes": 3966,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1332,
+              "margin_pct": 33.58547655068079,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Grant": {
+              "dem_votes": 8444,
+              "rep_votes": 11099,
+              "other_votes": 6,
+              "total_votes": 19549,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2655,
+              "margin_pct": 13.581257353317305,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Green": {
+              "dem_votes": 8542,
+              "rep_votes": 8292,
+              "other_votes": 18,
+              "total_votes": 16852,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -250,
+              "margin_pct": -1.4835034417279849,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Green Lake": {
+              "dem_votes": 2569,
+              "rep_votes": 5665,
+              "other_votes": 5,
+              "total_votes": 8239,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3096,
+              "margin_pct": 37.5773758951329,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Iowa": {
+              "dem_votes": 6149,
+              "rep_votes": 5160,
+              "other_votes": 14,
+              "total_votes": 11323,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -989,
+              "margin_pct": -8.734434337189791,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#6baed6"
+              }
+            },
+            "Iron": {
+              "dem_votes": 1164,
+              "rep_votes": 1985,
+              "other_votes": 0,
+              "total_votes": 3149,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 821,
+              "margin_pct": 26.07176881549698,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Jackson": {
+              "dem_votes": 3424,
+              "rep_votes": 4761,
+              "other_votes": 0,
+              "total_votes": 8185,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1337,
+              "margin_pct": 16.334758704948076,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Jefferson": {
+              "dem_votes": 16194,
+              "rep_votes": 21276,
+              "other_votes": 29,
+              "total_votes": 37499,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 5082,
+              "margin_pct": 13.552361396303903,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Juneau": {
+              "dem_votes": 3719,
+              "rep_votes": 6889,
+              "other_votes": 5,
+              "total_votes": 10613,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3170,
+              "margin_pct": 29.86902854989164,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Kenosha": {
+              "dem_votes": 33917,
+              "rep_votes": 32317,
+              "other_votes": 55,
+              "total_votes": 66289,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -1600,
+              "margin_pct": -2.4136734601517595,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Kewaunee": {
+              "dem_votes": 3117,
+              "rep_votes": 6385,
+              "other_votes": 3,
+              "total_votes": 9505,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3268,
+              "margin_pct": 34.381904260915306,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "La Crosse": {
+              "dem_votes": 33199,
+              "rep_votes": 23163,
+              "other_votes": 0,
+              "total_votes": 56362,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -10036,
+              "margin_pct": -17.806323409389304,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Lafayette": {
+              "dem_votes": 2545,
+              "rep_votes": 3911,
+              "other_votes": 0,
+              "total_votes": 6456,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1366,
+              "margin_pct": 21.158612143742257,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Langlade": {
+              "dem_votes": 2883,
+              "rep_votes": 5846,
+              "other_votes": 0,
+              "total_votes": 8729,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2963,
+              "margin_pct": 33.944323519303474,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Lincoln": {
+              "dem_votes": 4912,
+              "rep_votes": 7975,
+              "other_votes": 9,
+              "total_votes": 12896,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3063,
+              "margin_pct": 23.75155086848635,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Manitowoc": {
+              "dem_votes": 13180,
+              "rep_votes": 20721,
+              "other_votes": 17,
+              "total_votes": 33918,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 7541,
+              "margin_pct": 22.23303260805472,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Marathon": {
+              "dem_votes": 25781,
+              "rep_votes": 34446,
+              "other_votes": 26,
+              "total_votes": 60253,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 8665,
+              "margin_pct": 14.381026670871162,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Marinette": {
+              "dem_votes": 5519,
+              "rep_votes": 12019,
+              "other_votes": 21,
+              "total_votes": 17559,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 6500,
+              "margin_pct": 37.01805341989863,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Marquette": {
+              "dem_votes": 2519,
+              "rep_votes": 4902,
+              "other_votes": 17,
+              "total_votes": 7438,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2383,
+              "margin_pct": 32.03818230707179,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Menominee": {
+              "dem_votes": 895,
+              "rep_votes": 265,
+              "other_votes": 0,
+              "total_votes": 1160,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -630,
+              "margin_pct": -54.310344827586206,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Milwaukee": {
+              "dem_votes": 259316,
+              "rep_votes": 90226,
+              "other_votes": 399,
+              "total_votes": 349941,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -169090,
+              "margin_pct": -48.31957387102398,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#08306b"
+              }
+            },
+            "Monroe": {
+              "dem_votes": 6583,
+              "rep_votes": 10771,
+              "other_votes": 19,
+              "total_votes": 17373,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 4188,
+              "margin_pct": 24.1063719564842,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Oconto": {
+              "dem_votes": 5368,
+              "rep_votes": 13286,
+              "other_votes": 14,
+              "total_votes": 18668,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 7918,
+              "margin_pct": 42.41482751232055,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Oneida": {
+              "dem_votes": 8082,
+              "rep_votes": 11767,
+              "other_votes": 13,
+              "total_votes": 19862,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3685,
+              "margin_pct": 18.55301580908267,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Outagamie": {
+              "dem_votes": 40101,
+              "rep_votes": 44250,
+              "other_votes": 5,
+              "total_votes": 84356,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 4149,
+              "margin_pct": 4.918440893356727,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Ozaukee": {
+              "dem_votes": 22275,
+              "rep_votes": 27797,
+              "other_votes": 41,
+              "total_votes": 50113,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 5522,
+              "margin_pct": 11.019096841139026,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Pepin": {
+              "dem_votes": 1175,
+              "rep_votes": 2150,
+              "other_votes": 1,
+              "total_votes": 3326,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 975,
+              "margin_pct": 29.314491882140707,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Pierce": {
+              "dem_votes": 8493,
+              "rep_votes": 11144,
+              "other_votes": 9,
+              "total_votes": 19646,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2651,
+              "margin_pct": 13.49384098544233,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Polk": {
+              "dem_votes": 7542,
+              "rep_votes": 13872,
+              "other_votes": 4,
+              "total_votes": 21418,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 6330,
+              "margin_pct": 29.554580259594733,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Portage": {
+              "dem_votes": 18668,
+              "rep_votes": 15232,
+              "other_votes": 16,
+              "total_votes": 33916,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -3436,
+              "margin_pct": -10.130911664111334,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Price": {
+              "dem_votes": 2383,
+              "rep_votes": 4433,
+              "other_votes": 0,
+              "total_votes": 6816,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2050,
+              "margin_pct": 30.076291079812208,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Racine": {
+              "dem_votes": 39783,
+              "rep_votes": 41662,
+              "other_votes": 79,
+              "total_votes": 81524,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1879,
+              "margin_pct": 2.3048427456945193,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Richland": {
+              "dem_votes": 3046,
+              "rep_votes": 3739,
+              "other_votes": 6,
+              "total_votes": 6791,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 693,
+              "margin_pct": 10.204682668237373,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Rock": {
+              "dem_votes": 37345,
+              "rep_votes": 28526,
+              "other_votes": 63,
+              "total_votes": 65934,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -8819,
+              "margin_pct": -13.375496708830042,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#2171b5"
+              }
+            },
+            "Rusk": {
+              "dem_votes": 1985,
+              "rep_votes": 4416,
+              "other_votes": 9,
+              "total_votes": 6410,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2431,
+              "margin_pct": 37.92511700468019,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sauk": {
+              "dem_votes": 14431,
+              "rep_votes": 14625,
+              "other_votes": 2,
+              "total_votes": 29058,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 194,
+              "margin_pct": 0.6676302567279234,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Sawyer": {
+              "dem_votes": 3826,
+              "rep_votes": 5238,
+              "other_votes": 3,
+              "total_votes": 9067,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 1412,
+              "margin_pct": 15.572956876585419,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Shawano": {
+              "dem_votes": 5660,
+              "rep_votes": 11669,
+              "other_votes": 14,
+              "total_votes": 17343,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 6009,
+              "margin_pct": 34.64798477772012,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Sheboygan": {
+              "dem_votes": 21913,
+              "rep_votes": 29502,
+              "other_votes": 44,
+              "total_votes": 51459,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 7589,
+              "margin_pct": 14.747663188169222,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "St. Croix": {
+              "dem_votes": 19106,
+              "rep_votes": 27807,
+              "other_votes": 34,
+              "total_votes": 46947,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 8701,
+              "margin_pct": 18.533665622936503,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Taylor": {
+              "dem_votes": 2116,
+              "rep_votes": 6104,
+              "other_votes": 0,
+              "total_votes": 8220,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3988,
+              "margin_pct": 48.515815085158145,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Trempealeau": {
+              "dem_votes": 5027,
+              "rep_votes": 7116,
+              "other_votes": 9,
+              "total_votes": 12152,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2089,
+              "margin_pct": 17.19058591178407,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Vernon": {
+              "dem_votes": 6275,
+              "rep_votes": 6857,
+              "other_votes": 12,
+              "total_votes": 13144,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 582,
+              "margin_pct": 4.427875836883749,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#fcbba1"
+              }
+            },
+            "Vilas": {
+              "dem_votes": 4770,
+              "rep_votes": 8101,
+              "other_votes": 5,
+              "total_votes": 12876,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3331,
+              "margin_pct": 25.869835352593974,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Walworth": {
+              "dem_votes": 18620,
+              "rep_votes": 27110,
+              "other_votes": 39,
+              "total_votes": 45769,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 8490,
+              "margin_pct": 18.549673359697614,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            },
+            "Washburn": {
+              "dem_votes": 3168,
+              "rep_votes": 5582,
+              "other_votes": 3,
+              "total_votes": 8753,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 2414,
+              "margin_pct": 27.579115731749116,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Washington": {
+              "dem_votes": 21595,
+              "rep_votes": 48277,
+              "other_votes": 48,
+              "total_votes": 69920,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 26682,
+              "margin_pct": 38.16075514874142,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waukesha": {
+              "dem_votes": 85266,
+              "rep_votes": 130437,
+              "other_votes": 195,
+              "total_votes": 215898,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 45171,
+              "margin_pct": 20.922380012783815,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waupaca": {
+              "dem_votes": 7750,
+              "rep_votes": 15057,
+              "other_votes": 14,
+              "total_votes": 22821,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 7307,
+              "margin_pct": 32.01875465579948,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Waushara": {
+              "dem_votes": 3477,
+              "rep_votes": 7439,
+              "other_votes": 2,
+              "total_votes": 10918,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 3962,
+              "margin_pct": 36.28869756365635,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#67000d"
+              }
+            },
+            "Winnebago": {
+              "dem_votes": 35926,
+              "rep_votes": 35575,
+              "other_votes": 53,
+              "total_votes": 71554,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": -351,
+              "margin_pct": -0.4905386141934763,
+              "winner": "DEM",
+              "competitiveness": {
+                "color": "#c6dbef"
+              }
+            },
+            "Wood": {
+              "dem_votes": 13133,
+              "rep_votes": 18676,
+              "other_votes": 19,
+              "total_votes": 31828,
+              "dem_candidate": "Yee Leng Xiong",
+              "rep_candidate": "John S. Leiber",
+              "margin": 5543,
+              "margin_pct": 17.41548322231997,
+              "winner": "REP",
+              "competitiveness": {
+                "color": "#cb181d"
+              }
+            }
+          },
+          "election_type": "general"
         }
       }
     }

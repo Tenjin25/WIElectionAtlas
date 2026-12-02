@@ -31,6 +31,7 @@ INPUT_GLOBS = (
     "*/*__wi__special__general__ward.csv",
     "*/*__wi__spring__ward_all_contests.csv",
 )
+COUNTY_FALLBACK_GLOB = "*/*__wi__general__county.csv"
 
 DEM_PARTIES = {"DEM"}
 REP_PARTIES = {"REP"}
@@ -176,6 +177,17 @@ def iter_input_csv_paths() -> list[Path]:
                 continue
             seen.add(path)
             paths.append(path)
+
+    # A statewide ward workbook is not available immediately after every
+    # election. Allow a county-level file as a provisional fallback, but only
+    # when the matching ward file is absent so a completed canvass cannot be
+    # double-counted (the 2026 spring election ships both files, for example).
+    for path in sorted(DATA_DIR.glob(COUNTY_FALLBACK_GLOB)):
+        ward_path = path.with_name(path.name.replace("__county.csv", "__ward.csv"))
+        if ward_path.exists() or path in seen:
+            continue
+        seen.add(path)
+        paths.append(path)
     return paths
 
 
@@ -257,6 +269,7 @@ def main() -> None:
     )
     seen_total_rows = set()
     contest_election_types: dict[tuple[str, str], str] = {}
+    contest_reporting_levels: dict[tuple[str, str], str] = {}
 
     for csv_path in iter_input_csv_paths():
         year = csv_path.parent.name
@@ -274,6 +287,10 @@ def main() -> None:
                 if not should_include_contest(office_key, election_month, tags):
                     continue
                 contest_election_types[(year, office_key)] = election_type
+                if csv_path.name.endswith("__county.csv"):
+                    contest_reporting_levels[(year, office_key)] = "county"
+                else:
+                    contest_reporting_levels[(year, office_key)] = "ward"
                 county = normalize_county(row.get("county") or "")
                 if not county or county.endswith(":") or "total" in county.lower():
                     continue
@@ -318,6 +335,10 @@ def main() -> None:
         election_type = contest_election_types.get((year, office_key), "general")
         contest_bucket = office_bucket.setdefault("general", {"results": {}, "election_type": election_type})
         contest_bucket["election_type"] = election_type
+        reporting_level = contest_reporting_levels.get((year, office_key), "ward")
+        if reporting_level == "county":
+            contest_bucket["reporting_level"] = "county"
+            contest_bucket["provisional"] = True
         result = {
             "dem_votes": node["dem_votes"],
             "rep_votes": node["rep_votes"],
@@ -336,7 +357,7 @@ def main() -> None:
         contest_bucket["results"][county] = result
 
     payload = {
-        "generated_from": "Wisconsin ward-level general-election CSVs already in this workspace",
+        "generated_from": "Wisconsin ward-level election CSVs, with county-only provisional fallbacks when no ward file exists",
         "results_by_year": results_by_year,
     }
     OUT_PATH.write_text(json.dumps(payload, indent=2), encoding="utf-8")

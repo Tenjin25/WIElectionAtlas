@@ -1,0 +1,118 @@
+{
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 158860,
+        "rep_votes": 146903,
+        "other_votes": 363,
+        "total_votes": 306126,
+        "dem_candidate": "Mitchell Berman",
+        "rep_candidate": "Bryan Steil",
+        "margin": -11957,
+        "margin_pct": -3.9059080248002456,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "2": {
+        "dem_votes": 317156,
+        "rep_votes": 0,
+        "other_votes": 7698,
+        "total_votes": 324854,
+        "dem_candidate": "Mark Pocan",
+        "rep_candidate": "",
+        "margin": -317156,
+        "margin_pct": -97.63032008225233,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "3": {
+        "dem_votes": 173080,
+        "rep_votes": 151211,
+        "other_votes": 6075,
+        "total_votes": 330366,
+        "dem_candidate": "Rebecca Cooke",
+        "rep_candidate": "Derrick Van Orden",
+        "margin": -21869,
+        "margin_pct": -6.6196279278133945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 211908,
+        "rep_votes": 46301,
+        "other_votes": 7073,
+        "total_votes": 265282,
+        "dem_candidate": "Gwen Moore",
+        "rep_candidate": "Tim Rogers",
+        "margin": -165607,
+        "margin_pct": -62.42677603455945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "5": {
+        "dem_votes": 153288,
+        "rep_votes": 220999,
+        "other_votes": 296,
+        "total_votes": 374583,
+        "dem_candidate": "Andrew Beck",
+        "rep_candidate": "Scott Fitzgerald",
+        "margin": 67711,
+        "margin_pct": 18.076367587423885,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 141399,
+        "rep_votes": 172232,
+        "other_votes": 12792,
+        "total_votes": 326423,
+        "dem_candidate": "Brad Smith",
+        "rep_candidate": "Glenn Grothman",
+        "margin": 30833,
+        "margin_pct": 9.445719204835443,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "7": {
+        "dem_votes": 148645,
+        "rep_votes": 191846,
+        "other_votes": 298,
+        "total_votes": 340789,
+        "dem_candidate": "Fred Clark",
+        "rep_candidate": "Michael Alfonso",
+        "margin": 43201,
+        "margin_pct": 12.67675893294678,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 150334,
+        "rep_votes": 177291,
+        "other_votes": 189,
+        "total_votes": 327814,
+        "dem_candidate": "Rick Crosson",
+        "rep_candidate": "Tony Wied",
+        "margin": 26957,
+        "margin_pct": 8.22326075152373,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      }
+    }
+  }
+}

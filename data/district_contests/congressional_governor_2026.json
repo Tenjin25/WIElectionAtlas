@@ -1,0 +1,118 @@
+{
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 162456,
+        "rep_votes": 143505,
+        "other_votes": 571,
+        "total_votes": 306532,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": -18951,
+        "margin_pct": -6.18238878812,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 294358,
+        "rep_votes": 98037,
+        "other_votes": 679,
+        "total_votes": 393074,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": -196321,
+        "margin_pct": -49.94504851503788,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "3": {
+        "dem_votes": 169441,
+        "rep_votes": 161128,
+        "other_votes": 463,
+        "total_votes": 331032,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": -8313,
+        "margin_pct": -2.511237584281882,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "4": {
+        "dem_votes": 219713,
+        "rep_votes": 47756,
+        "other_votes": 698,
+        "total_votes": 268167,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": -171957,
+        "margin_pct": -64.12310239514929,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "5": {
+        "dem_votes": 155596,
+        "rep_votes": 219194,
+        "other_votes": 675,
+        "total_votes": 375465,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": 63598,
+        "margin_pct": 16.938462972580666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 147148,
+        "rep_votes": 179722,
+        "other_votes": 644,
+        "total_votes": 327514,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": 32574,
+        "margin_pct": 9.945834376545735,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "7": {
+        "dem_votes": 141250,
+        "rep_votes": 200485,
+        "other_votes": 470,
+        "total_votes": 342205,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": 59235,
+        "margin_pct": 17.30979968147748,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 151213,
+        "rep_votes": 178157,
+        "other_votes": 450,
+        "total_votes": 329820,
+        "dem_candidate": "David Crowley",
+        "rep_candidate": "Tom Tiffany",
+        "margin": 26944,
+        "margin_pct": 8.169304469104361,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      }
+    }
+  }
+}
