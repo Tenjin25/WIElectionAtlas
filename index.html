@@ -10603,8 +10603,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-10-06-mobile-contest-ready-v4';
-    const APP_BUILD_ID = '2026-10-06-mobile-contest-ready-v4';
+    const DATA_CACHE_BUSTER = '2026-12-01-certified-ward-results-v1';
+    const APP_BUILD_ID = '2026-12-01-certified-ward-results-v1';
 
     function withCacheBuster(path) {
       const p = (path || '').toString().trim();
@@ -10682,7 +10682,7 @@ document.addEventListener('DOMContentLoaded', function() {
         district_contests_dirs: {
           '2022': withBase('./data/district_contests'),
           '2024': withBase('./data/district_contests_2024_lines'),
-          '2026': ''
+          '2026': withBase('./data/district_contests')
         },
         districts_info: withBase('./data/cvap_aggregates/congressional_2022__demographics_cvap24.csv'),
         state_house_info: withBase('./data/cvap_aggregates/state_house_2022__demographics_cvap24.csv'),

@@ -1,0 +1,118 @@
+{
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 163827,
+        "rep_votes": 140371,
+        "other_votes": 237,
+        "total_votes": 304435,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": -23456,
+        "margin_pct": -7.704764563864208,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 294077,
+        "rep_votes": 96567,
+        "other_votes": 278,
+        "total_votes": 390922,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": -197510,
+        "margin_pct": -50.52414548170735,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "3": {
+        "dem_votes": 172772,
+        "rep_votes": 155804,
+        "other_votes": 213,
+        "total_votes": 328789,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": -16968,
+        "margin_pct": -5.160756594654931,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 216967,
+        "rep_votes": 48135,
+        "other_votes": 273,
+        "total_votes": 265375,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": -168832,
+        "margin_pct": -63.6201601507301,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "5": {
+        "dem_votes": 156720,
+        "rep_votes": 216371,
+        "other_votes": 211,
+        "total_votes": 373302,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": 59651,
+        "margin_pct": 15.979287547347724,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 148749,
+        "rep_votes": 176797,
+        "other_votes": 160,
+        "total_votes": 325706,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": 28048,
+        "margin_pct": 8.611447133304269,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "7": {
+        "dem_votes": 145087,
+        "rep_votes": 195270,
+        "other_votes": 141,
+        "total_votes": 340498,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": 50183,
+        "margin_pct": 14.738118872944922,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 153103,
+        "rep_votes": 175073,
+        "other_votes": 133,
+        "total_votes": 328309,
+        "dem_candidate": "Josh Kaul",
+        "rep_candidate": "Eric Toney",
+        "margin": 21970,
+        "margin_pct": 6.691866503811958,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      }
+    }
+  }
+}

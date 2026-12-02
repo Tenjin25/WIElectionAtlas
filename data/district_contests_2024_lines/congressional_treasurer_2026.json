@@ -1,0 +1,118 @@
+{
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 153760,
+        "rep_votes": 147635,
+        "other_votes": 288,
+        "total_votes": 301683,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": -6125,
+        "margin_pct": -2.0302768137415765,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "2": {
+        "dem_votes": 280266,
+        "rep_votes": 106149,
+        "other_votes": 343,
+        "total_votes": 386758,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": -174117,
+        "margin_pct": -45.019624674861284,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "3": {
+        "dem_votes": 160602,
+        "rep_votes": 165063,
+        "other_votes": 307,
+        "total_votes": 325972,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": 4461,
+        "margin_pct": 1.3685224497809627,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcbba1"
+        }
+      },
+      "4": {
+        "dem_votes": 210613,
+        "rep_votes": 51187,
+        "other_votes": 310,
+        "total_votes": 262110,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": -159426,
+        "margin_pct": -60.82408149250315,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "5": {
+        "dem_votes": 143755,
+        "rep_votes": 226089,
+        "other_votes": 295,
+        "total_votes": 370139,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": 82334,
+        "margin_pct": 22.244075874198614,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 137234,
+        "rep_votes": 184915,
+        "other_votes": 210,
+        "total_votes": 322359,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": 47681,
+        "margin_pct": 14.791273083735835,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 134490,
+        "rep_votes": 203871,
+        "other_votes": 197,
+        "total_votes": 338558,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": 69381,
+        "margin_pct": 20.493091287164976,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 141718,
+        "rep_votes": 183505,
+        "other_votes": 177,
+        "total_votes": 325400,
+        "dem_candidate": "Yee Leng Xiong",
+        "rep_candidate": "John S. Leiber",
+        "margin": 41787,
+        "margin_pct": 12.841733251382914,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}
